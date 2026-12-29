@@ -50,16 +50,17 @@ I focus on delivering complete digital solutions, from the initial idea to produ
 
 ![Tools](https://skillicons.dev/icons?i=vscode,pnpm,powershell)
 
-## 04 — Beyond Web Development
+## 04 — Complementary Expertise
 
-My complementary experience includes:
+Beyond web development, my experience includes:
 
 - Quality Assurance & Software Testing
 - Test Automation
+- Software Architecture
 - Infrastructure & Deployment
-- AI-Assisted Software Development
+- Version Control & Development Workflows
 
-These skills complement my primary focus on web development and help me build more reliable, maintainable software.
+These complementary skills support my primary focus on building reliable, maintainable and scalable web applications.
 
 ## 05 — Development Philosophy
 
