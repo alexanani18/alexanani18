@@ -1,16 +1,80 @@
-## Hi there 👋
 
-<!--
-**alexanani18/alexanani18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Alexandru Scraba
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Full-Stack Web Developer
+
+*Turning ideas into modern digital experiences.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-alex--dev.ro-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alex-dev.ro)
+
+**DESIGN · DEVELOP · DELIVER**
+
+</div>
+
+---
+
+## 01 — About Me
+
+I'm a Full-Stack Web Developer based in Romania, passionate about building modern, scalable and reliable web applications.
+
+My approach combines frontend and backend development with clean architecture, thoughtful design and quality engineering.
+
+I focus on delivering complete digital solutions, from the initial idea to production.
+
+## 02 — What I Do
+
+- Modern websites and web applications
+- Responsive frontend development
+- Backend systems and REST APIs
+- Database design and integration
+- Deployment and infrastructure
+- Software quality and test automation
+
+## 03 — Technology Stack
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
+
+**Backend & Databases**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mysql)
+
+**Infrastructure & Version Control**
+
+![Infrastructure](https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare,git,github)
+
+**Development Tools**
+
+![Tools](https://skillicons.dev/icons?i=vscode,pnpm,powershell)
+
+## 04 — Beyond Web Development
+
+My complementary experience includes:
+
+- Quality Assurance & Software Testing
+- Test Automation
+- Infrastructure & Deployment
+- AI-Assisted Software Development
+
+These skills complement my primary focus on web development and help me build more reliable, maintainable software.
+
+## 05 — Development Philosophy
+
+> Good software is not just about writing code.
+> It's about solving real problems, creating meaningful experiences and continuously improving.
+
+## 06 — Let's Connect
+
+- **Portfolio:** [alex-dev.ro](https://alex-dev.ro)
+- **Location:** Romania
+
+---
+
+<div align="center">
+
+**BUILD. LEARN. IMPROVE. REPEAT.**
+
+</div>
