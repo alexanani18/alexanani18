@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="525" viewBox="0 0 1600 525">
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1019"/>
+      <stop offset="55%" stop-color="#151c2b"/>
+      <stop offset="100%" stop-color="#292019"/>
+    </linearGradient>
+
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#60738b" stroke-width="1" opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="525" rx="16" fill="url(#background)"/>
+  <rect width="1600" height="525" rx="16" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#60738b" stroke-width="2" opacity="0.22">
+    <path d="M0 450L375 75V0"/>
+    <path d="M0 500L425 75V0"/>
+    <path d="M1600 75L1225 450V525"/>
+    <path d="M1600 25L1175 450V525"/>
+    <circle cx="175" cy="262" r="130"/>
+    <circle cx="1425" cy="262" r="130"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="800" y="80" fill="#dba16b" font-size="25" letter-spacing="10">
+      DESIGN · DEVELOP · DELIVER
+    </text>
+
+    <text x="800" y="215" fill="#f1f5f9" font-size="90" font-weight="700">
+      Alexandru Scraba
+    </text>
+
+    <text x="800" y="298" fill="#a5c9ee" font-size="47" font-weight="500">
+      Full-Stack Web Developer
+    </text>
+
+    <path d="M700 348H900" stroke="#dba16b" stroke-width="5"/>
+
+    <text x="800" y="408" fill="#aab4c3" font-size="30">
+      Turning ideas into modern digital experiences.
+    </text>
+
+    <text x="800" y="482" fill="#dba16b" font-size="25" letter-spacing="8">
+      ALEX-DEV.RO
+    </text>
+  </g>
+</svg>
