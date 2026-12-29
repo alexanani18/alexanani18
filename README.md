@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
   <img src="./assets/banner.svg" alt="Alexandru Scraba — Full-Stack Web Developer" width="100%"/>
@@ -12,26 +11,26 @@
 
 ---
 
-## 01 — About Me
+## About Me
 
-I'm a Full-Stack Web Developer based in Romania, passionate about building modern, scalable and reliable web applications.
+I'm a **Full-Stack Web Developer** based in Romania, focused on building modern, scalable and reliable web applications.
 
-My approach combines frontend and backend development with clean architecture, thoughtful design and quality engineering.
+I combine frontend and backend development with clean architecture, thoughtful design and quality engineering to deliver complete digital solutions — from concept to production.
 
-I focus on delivering complete digital solutions, from the initial idea to production.
+My goal is to create software that is functional, maintainable and meaningful to the people who use it.
 
-## 02 — What I Do
+## What I Do
 
-- Modern websites and web applications
-- Responsive frontend development
-- Backend systems and REST APIs
-- Database design and integration
-- Deployment and infrastructure
-- Software quality and test automation
+| Frontend Development | Backend Development |
+| :--- | :--- |
+| Responsive Web Design | Server-Side Development |
+| Modern User Interfaces | REST API Development |
+| Interactive Web Applications | Database Design & Integration |
+| Performance Optimization | Application Architecture |
 
-## 03 — Technology Stack
+## Technology Stack
 
-**Frontend**
+**Frontend Development**
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)
 
@@ -39,32 +38,43 @@ I focus on delivering complete digital solutions, from the initial idea to produ
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,mysql)
 
-**Infrastructure & Version Control**
+**Infrastructure & Deployment**
 
-![Infrastructure](https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare,git,github)
+![Infrastructure](https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,cloudflare)
 
-**Development Tools**
+**Version Control & Development Tools**
 
-![Tools](https://skillicons.dev/icons?i=vscode,pnpm,powershell)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,pnpm,powershell)
 
-## 04 — Complementary Expertise
+## Complementary Expertise
 
 Beyond web development, my experience includes:
 
-- Quality Assurance & Software Testing
-- Test Automation
-- Software Architecture
-- Infrastructure & Deployment
-- Version Control & Development Workflows
+| Quality Engineering | Infrastructure & Operations |
+| :--- | :--- |
+| Quality Assurance | Application Deployment |
+| Software Testing | Server Management |
+| Test Automation | Infrastructure Configuration |
+| Regression Testing | Development Workflows |
 
-These complementary skills support my primary focus on building reliable, maintainable and scalable web applications.
+These complementary skills allow me to approach software development with a broader perspective, ensuring quality and reliability throughout the entire development lifecycle.
 
-## 05 — Development Philosophy
+## Development Philosophy
+
+- **Clean Code** — Readable, maintainable and well-structured.
+- **Performance** — Efficient and scalable solutions.
+- **User Experience** — Intuitive and accessible interfaces.
+- **Quality** — Reliability throughout the development process.
+- **Continuous Improvement** — Always learning, refining and evolving.
 
 > Good software is not just about writing code.
-> It's about solving real problems, creating meaningful experiences and continuously improving.
+> It's about solving real problems and creating meaningful experiences.
 
-## 06 — Let's Connect
+## Let's Connect
+
+Interested in my work or a potential collaboration?
+
+Explore my portfolio and discover more about my professional experience.
 
 - **Portfolio:** [alex-dev.ro](https://alex-dev.ro)
 - **Location:** Romania
@@ -73,6 +83,8 @@ These complementary skills support my primary focus on building reliable, mainta
 
 <div align="center">
 
-**BUILD. LEARN. IMPROVE. REPEAT.**
+  **DESIGN · DEVELOP · DELIVER**
+
+  *Build. Learn. Improve. Repeat.*
 
 </div>
