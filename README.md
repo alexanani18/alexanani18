@@ -1,15 +1,12 @@
 
+
 <div align="center">
 
-# Alexandru Scraba
+  <img src="./assets/banner.svg" alt="Alexandru Scraba — Full-Stack Web Developer" width="100%"/>
 
-### Full-Stack Web Developer
+  <br/>
 
-*Turning ideas into modern digital experiences.*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-alex--dev.ro-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alex-dev.ro)
-
-**DESIGN · DEVELOP · DELIVER**
+  [![Portfolio](https://img.shields.io/badge/PORTFOLIO-ALEX--DEV.RO-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alex-dev.ro)
 
 </div>
 
