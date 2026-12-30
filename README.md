@@ -77,7 +77,8 @@ Interested in my work or a potential collaboration?
 Explore my portfolio and discover more about my professional experience.
 
 - **Portfolio:** [alex-dev.ro](https://alex-dev.ro)
-- **Location:** Romania
+- **LinkedIn:** [Alexandru Scraba](https://www.linkedin.com/in/alexandru-scraba/)
+- **Location:** Arad, Romania
 
 ---
 
